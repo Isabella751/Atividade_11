@@ -1,10 +1,10 @@
-import express from "express";
+import express from "express"
 import {
-  listarUsuarios,
-  criarUsuario,
-  obterUsuario,
-  atualizarUsuario,
-  deletarUsuario,
+    criarUsuario,
+    listarUsuarios,
+    obterUsuario,
+    atualizarUsuario,
+    deletarUsuario
 } from "../controllers/usuario.controller.js";
 
 const router = express.Router();
